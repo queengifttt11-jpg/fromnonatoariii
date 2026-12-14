@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Fromnonatoari♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+>
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body {
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    min-height: 100vh;
+
+    background-image:
+        url("background.png");
+
+    background-size:
+        cover;
+
+    background-position:
+        center;
+
+    background-repeat:
+        no-repeat;
+
+    background-attachment:
+        fixed;
+
+    color:
+        #5f4c4c;
+
+    overflow-x:
+        hidden;
+}
+
+
+/* =====================================================
+   SOFT OVERLAY
+===================================================== */
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        rgba(
+            255,
+            224,
+            224,
+            .12
+        );
+
+    pointer-events:
+        none;
+
+    z-index:
+        -1;
+}
+
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+.wrapper {
+
+    min-height:
+        100vh;
+
+    width:
+        100%;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    padding:
+        18px 14px;
+}
+
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+
+.card {
+
+    width:
+        min(
+            100%,
+            330px
+        );
+
+    height:
+        min(
+            590px,
+            calc(100vh - 36px)
+        );
+
+    min-height:
+        520px;
+
+    background:
+        #fffdfc;
+
+    border-radius:
+        28px;
+
+    position:
+        relative;
+
+    overflow:
+        hidden;
+
+    box-shadow:
+
+        0 18px 45px
+        rgba(
+            115,
+            72,
+            72,
+            .20
+        ),
+
+        0 3px 10px
+        rgba(
+            115,
+            72,
+            72,
+            .08
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .9
+        );
+}
+
+
+/* =====================================================
+   INNER DECORATION
+===================================================== */
+
+.card::before {
+
+    content: "";
+
+    position:
+        absolute;
+
+    inset:
+        7px;
+
+    border:
+        1px solid
+        rgba(
+            213,
+            139,
+            145,
+            .18
+        );
+
+    border-radius:
+        23px;
+
+    pointer-events:
+        none;
+
+    z-index:
+        20;
+}
+
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.page {
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    padding:
+        28px 25px;
+
+    display:
+        none;
+
+    flex-direction:
+        column;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    text-align:
+        center;
+
+    position:
+        relative;
+
+    z-index:
+        5;
+}
+
+.page.active {
+
+    display:
+        flex;
+
+    animation:
+        pageIn
+        .55s
+        cubic-bezier(
+            .22,
+            1,
+            .36,
+            1
+        );
+}
+
+
+@keyframes pageIn {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(14px)
+            scale(.98);
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =====================================================
+   SMALL LABEL
+===================================================== */
+
+.eyebrow {
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size:
+        10px;
+
+    letter-spacing:
+        3px;
+
+    text-transform:
+        uppercase;
+
+    color:
+        #c9858b;
+
+    font-weight:
+        700;
+
+    margin-bottom:
+        8px;
+}
+
+
+/* =====================================================
+   TITLE
+===================================================== */
+
+.title {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        26px;
+
+    line-height:
+        1.2;
+
+    font-weight:
+        600;
+
+    color:
+        #9f6269;
+
+    margin-bottom:
+        7px;
+}
+
+
+/* =====================================================
+   SUBTITLE
+===================================================== */
+
+.subtitle {
+
+    max-width:
+        250px;
+
+    font-size:
+        12.5px;
+
+    line-height:
+        1.65;
+
+    color:
+        #806c6c;
+
+    font-weight:
+        500;
+
+    margin-bottom:
+        17px;
+}
+
+
+/* =====================================================
+   CHARACTER
+===================================================== */
+
+.character {
+
+    width:
+        165px;
+
+    height:
+        165px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    margin-bottom:
+        8px;
+
+    animation:
+        floating
+        3.5s
+        ease-in-out
+        infinite;
+}
+
+
+.character img {
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    object-fit:
+        contain;
+
+    display:
+        block;
+}
+
+
+@keyframes floating {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0);
+    }
+
+    50% {
+
+        transform:
+            translateY(-6px);
+    }
+}
+
+
+/* =====================================================
+   ENVELOPE IMAGE
+===================================================== */
+
+.envelope {
+
+    width:
+        220px;
+
+    height:
+        155px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    margin:
+        4px 0 17px;
+
+    cursor:
+        pointer;
+
+    transition:
+        transform .3s ease;
+}
+
+
+.envelope img {
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    object-fit:
+        contain;
+
+    display:
+        block;
+
+    filter:
+        drop-shadow(
+            0 9px 12px
+            rgba(
+                135,
+                78,
+                83,
+                .15
+            )
+        );
+}
+
+
+.envelope:hover {
+
+    transform:
+        translateY(-5px)
+        rotate(-1deg);
+}
+
+
+.envelope:active {
+
+    transform:
+        scale(.96);
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.primary-btn {
+
+    border:
+        none;
+
+    background:
+        #d88f96;
+
+    color:
+        white;
+
+    padding:
+        10px 22px;
+
+    border-radius:
+        999px;
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size:
+        12px;
+
+    font-weight:
+        700;
+
+    cursor:
+        pointer;
+
+    box-shadow:
+        0 7px 16px
+        rgba(
+            185,
+            103,
+            111,
+            .20
+        );
+
+    transition:
+        .25s ease;
+}
+
+
+.primary-btn:hover {
+
+    background:
+        #ce7e86;
+
+    transform:
+        translateY(-2px);
+}
+
+
+.primary-btn:active {
+
+    transform:
+        scale(.95);
+}
+
+
+/* =====================================================
+   PAGE 2
+===================================================== */
+
+.page-two {
+
+    justify-content:
+        center;
+}
+
+
+.page-two .character {
+
+    width:
+        180px;
+
+    height:
+        180px;
+
+    margin-bottom:
+        7px;
+}
+
+
+.question {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    color:
+        #9f6269;
+
+    font-size:
+        27px;
+
+    font-weight:
+        600;
+
+    line-height:
+        1.25;
+
+    margin-bottom:
+        7px;
+}
+
+
+.question-sub {
+
+    font-size:
+        12.5px;
+
+    color:
+        #806c6c;
+
+    line-height:
+        1.6;
+
+    max-width:
+        240px;
+
+    margin-bottom:
+        24px;
+}
+
+
+/* =====================================================
+   ANSWER BUTTONS
+===================================================== */
+
+.answer-area {
+
+    width:
+        100%;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+
+    min-height:
+        70px;
+
+    position:
+        relative;
+}
+
+
+.yes-btn {
+
+    border:
+        none;
+
+    background:
+        #d88f96;
+
+    color:
+        white;
+
+    padding:
+        11px 20px;
+
+    border-radius:
+        999px;
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size:
+        12px;
+
+    font-weight:
+        700;
+
+    cursor:
+        pointer;
+
+    box-shadow:
+        0 7px 15px
+        rgba(
+            185,
+            103,
+            111,
+            .20
+        );
+
+    transition:
+        transform .4s
+        cubic-bezier(
+            .22,
+            1,
+            .36,
+            1
+        );
+}
+
+
+.no-btn {
+
+    border:
+        none;
+
+    background:
+        #f1e8e6;
+
+    color:
+        #8b7774;
+
+    padding:
+        10px 18px;
+
+    border-radius:
+        999px;
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    font-size:
+        12px;
+
+    font-weight:
+        600;
+
+    cursor:
+        pointer;
+
+    transition:
+        .3s ease;
+}
+
+
+.no-btn:hover {
+
+    background:
+        #eadbd8;
+}
+
+
+/* =====================================================
+   PAGE 3
+===================================================== */
+
+.page-three {
+
+    justify-content:
+        flex-start;
+
+    padding-top:
+        23px;
+
+    padding-bottom:
+        23px;
+}
+
+
+.page-three .character {
+
+    width:
+        125px;
+
+    height:
+        125px;
+
+    flex-shrink:
+        0;
+
+    margin-bottom:
+        7px;
+}
+
+
+.page-three .title {
+
+    font-size:
+        23px;
+
+    margin-bottom:
+        13px;
+}
+
+
+/* =====================================================
+   LETTER
+===================================================== */
+
+.letter-box {
+
+    width:
+        100%;
+
+    flex:
+        1;
+
+    min-height:
+        0;
+
+    background:
+        #fff8f6;
+
+    border:
+        1px solid
+        #f0d9d5;
+
+    border-radius:
+        18px;
+
+    padding:
+        17px 15px;
+
+    overflow-y:
+        auto;
+
+    text-align:
+        left;
+
+    box-shadow:
+        inset 0 1px 0
+        rgba(
+            255,
+            255,
+            255,
+            .8
+        );
+}
+
+
+.letter-box::-webkit-scrollbar {
+
+    width:
+        3px;
+}
+
+
+.letter-box::-webkit-scrollbar-track {
+
+    background:
+        transparent;
+}
+
+
+.letter-box::-webkit-scrollbar-thumb {
+
+    background:
+        #dca0a4;
+
+    border-radius:
+        10px;
+}
+
+
+/* =====================================================
+   LONG TEXT
+===================================================== */
+
+.long-text {
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    color:
+        #604f4d;
+
+    font-size:
+        12.5px;
+
+    line-height:
+        1.8;
+
+    white-space:
+        pre-line;
+}
+
+
+/* =====================================================
+   CONTINUE BUTTON
+===================================================== */
+
+.continue-btn {
+
+    margin-top:
+        13px;
+
+    flex-shrink:
+        0;
+}
+
+
+/* =====================================================
+   PAGE 4
+===================================================== */
+
+.page-four .character {
+
+    width:
+        205px;
+
+    height:
+        205px;
+
+    margin-bottom:
+        12px;
+}
+
+
+.thank-you {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        22px;
+
+    line-height:
+        1.45;
+
+    color:
+        #9f6269;
+
+    font-weight:
+        600;
+
+    max-width:
+        265px;
+}
+
+
+.small-heart {
+
+    margin-top:
+        12px;
+
+    color:
+        #d88f96;
+
+    font-size:
+        20px;
+}
+
+
+/* =====================================================
+   MUSIC BUTTON
+===================================================== */
+
+.music-control {
+
+    position:
+        fixed;
+
+    right:
+        18px;
+
+    bottom:
+        18px;
+
+    width:
+        42px;
+
+    height:
+        42px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .8
+        );
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(
+            255,
+            253,
+            252,
+            .92
+        );
+
+    color:
+        #c9858b;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    font-size:
+        17px;
+
+    cursor:
+        pointer;
+
+    box-shadow:
+        0 6px 18px
+        rgba(
+            120,
+            75,
+            75,
+            .15
+        );
+
+    z-index:
+        9999;
+
+    transition:
+        .25s ease;
+}
+
+
+.music-control:hover {
+
+    transform:
+        scale(1.08);
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.floating-heart {
+
+    position:
+        fixed;
+
+    bottom:
+        -20px;
+
+    color:
+        rgba(
+            208,
+            125,
+            133,
+            .65
+        );
+
+    pointer-events:
+        none;
+
+    z-index:
+        999;
+
+    animation:
+        heartFloat
+        5s
+        linear
+        forwards;
+}
+
+
+@keyframes heartFloat {
+
+    0% {
+
+        transform:
+            translateY(0)
+            rotate(0);
+
+        opacity:
+            0;
+    }
+
+    10% {
+
+        opacity:
+            .8;
+    }
+
+    100% {
+
+        transform:
+            translateY(-110vh)
+            rotate(25deg);
+
+        opacity:
+            0;
+    }
+}
+
+
+/* =====================================================
+   MOBILE SMALL
+===================================================== */
+
+@media(max-height:650px) {
+
+    .card {
+
+        height:
+            calc(100vh - 24px);
+
+        min-height:
+            500px;
+    }
+
+
+    .page {
+
+        padding:
+            20px;
+    }
+
+
+    .character {
+
+        width:
+            140px;
+
+        height:
+            140px;
+    }
+
+
+    .envelope {
+
+        width:
+            195px;
+
+        height:
+            135px;
+
+        margin-bottom:
+            12px;
+    }
+
+
+    .page-two .character {
+
+        width:
+            145px;
+
+        height:
+            145px;
+    }
+
+
+    .page-four .character {
+
+        width:
+            170px;
+
+        height:
+            170px;
+    }
+
+
+    .question {
+
+        font-size:
+            24px;
+    }
+}
+
+
+/* =====================================================
+   VERY SMALL PHONE
+===================================================== */
+
+@media(max-width:350px) {
+
+    .wrapper {
+
+        padding:
+            10px;
+    }
+
+
+    .card {
+
+        width:
+            100%;
+
+        height:
+            calc(100vh - 20px);
+
+        border-radius:
+            25px;
+    }
+
+
+    .page {
+
+        padding:
+            20px;
+    }
+
+
+    .title {
+
+        font-size:
+            23px;
+    }
+
+
+    .character {
+
+        width:
+            145px;
+
+        height:
+            145px;
+    }
+
+
+    .envelope {
+
+        width:
+            190px;
+
+        height:
+            130px;
+    }
+
+
+    .page-three .character {
+
+        width:
+            110px;
+
+        height:
+            110px;
+    }
+
+
+    .long-text {
+
+        font-size:
+            12px;
+    }
+
+
+    .music-control {
+
+        right:
+            12px;
+
+        bottom:
+            12px;
+
+        width:
+            38px;
+
+        height:
+            38px;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     MUSIC
+===================================================== -->
+
+<audio
+    id="bgMusic"
+    src="musik.mp3"
+    loop
+    preload="auto"
+    autoplay
+></audio>
+
+
+<!-- =====================================================
+     MUSIC CONTROL
+===================================================== -->
+
+<button
+    class="music-control"
+    id="musicButton"
+    onclick="toggleMusic()"
+    aria-label="Kontrol musik"
+>
+    ♫
+</button>
+
+
+<div class="wrapper">
+
+
+    <main class="card">
+
+
+        <!-- =================================================
+             PAGE 1
+        ================================================= -->
+
+        <section
+            class="page active"
+            id="page1"
+        >
+
+            <div class="character">
+
+                <img
+                    src="icon1.webp"
+                    alt="Karakter"
+                >
+
+            </div>
+
+
+            <h1 class="title">
+
+                ada surat buat kamu
+
+            </h1>
+
+
+            <p class="subtitle">
+
+                aku punya sedikit sesuatu
+                yang mau aku sampaikan.
+                buka pelan-pelan ya ♡
+
+            </p>
+
+
+            <div
+                class="envelope"
+                onclick="openPageTwo()"
+            >
+
+                <img
+                    src="envelope.png"
+                    alt="Envelope"
+                >
+
+            </div>
+
+
+            <button
+                class="primary-btn"
+                onclick="openPageTwo()"
+            >
+
+                buka surat
+
+            </button>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             PAGE 2
+        ================================================= -->
+
+        <section
+            class="page page-two"
+            id="page2"
+        >
+
+            <div class="character">
+
+                <img
+                    src="icon2.webp"
+                    alt="Karakter"
+                >
+
+            </div>
+
+
+            <h2 class="question">
+
+                Maafin Aku Sayanggg!!!
+
+            </h2>
+
+
+            <p class="question-sub">
+
+                aku tahu kamu lagi kesel sama aku...
+                tapi boleh nggak aku jelasin semuanya?
+
+            </p>
+
+
+            <div class="answer-area">
+
+
+                <button
+                    class="yes-btn"
+                    id="yesBtn"
+                    onclick="yesAnswer()"
+                >
+
+                    iya, aku maafin
+
+                </button>
+
+
+                <button
+                    class="no-btn"
+                    id="noBtn"
+                    onclick="noAnswer()"
+                >
+
+                    engga
+
+                </button>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             PAGE 3
+        ================================================= -->
+
+        <section
+            class="page page-three"
+            id="page3"
+        >
+
+
+            <div class="character">
+
+                <img
+                    src="icon3.webp"
+                    alt="Karakter"
+                >
+
+            </div>
+
+
+            <h2 class="title">
+
+                FOR YOU ♡
+
+            </h2>
+
+
+            <div class="letter-box">
+
+
+                <div class="long-text">
+
+Dear my Love
+Ari 🤍
+
+Terimakasih yaa udah maafin akuu 
+Maaf jika aku udab bikin kamu kecewa sama diri aku aku juga udah bikin kamu marah sama sedih bahkan sakit hati 
+Aku sadar aku salah , maafin aku yaa
+Kadang aku egois banget dan masih banyak kurangnya dan tanpa aku sadar aku sering bikin kamu jadi badmood 
+
+Aku gamau rumah kita seperti ini teruss
+Mungkin ini salah satu cara bisa maafin aku 
+
+Aku tau kita jarang ketemu , hal ha kecil aja bisa menimbulkan kesalahpahaman karena kita jarang ketemu , nggak saling liat expresi satu sama lain dan kadang cuma bisa nebak dari chat
+
+Aku juga sadar mungkin ada sikap atau perkataan aku yang bikin kamu kesel kecewa bahkan sampe marah sama aku 
+
+Aku tau kamu punya alasan buat kesel aku juga gamau memaksa kamu buat langsung baik baik aja, kalau kamu masih butuh waktu , aku ngerti 
+
+Tapi aku mau kamu tau satu hal 
+Meskipun kita lagi jauh aku tetap perduli sama kamu
+Mikirin kamu , tetap nunggu kabar dari mu dan aku tetap ingin hubungan ini baik baik lagi
+
+Kadang aku memang masih salah dalam memahami kamu , kadang aku terlalu fokus sama sudut pandang diriku sendiri , sampai lupa kalau perasaan kamu juga perlu aku dengarkan.
+
+Maaf kalau selama 3th lebih ini aku blm bisa jadi pasangan yang selalu ngertii kamu
+Maaf kalau ada perkataanku yang bikin kamu sakit  hati
+
+Dan maaf kalau saat kamu sebenarnya cuma ingin dimengerti , aku malah membuat semuanya semakin rumit 
+
+Aku minta jangan menyerah sama kita hanya karena kita sedang melewati masa yang nggak mudah 
+
+LDR memang ga selalu gampang , ada saat kita ingin bertemu tapi keadaan belum memungkinkan , ada saat dimana kita ingin dipeluk yang bisa dilakuin cuma saling chat dan mungkin itu yang bikin kita terkadang lebih cepat emosi 
+
+Tapi aku percaya hubungan bukan tentang saat semuanya menyenangkan tapi hubungan juga tentang bagaimana kita tetap memahami satu sama lain ketika sedang ada masalah 
+
+Aku masih memilih kamu
+Aku masih ingin memperbaiki semuanya sama kamu 
+Dan aku masih mau belajar memahami kamu
+Dan aku masih mau belajar dan berusaha agar hubungan ini masih tetap jalan 
+
+Aku syg kamuu 
+Withlove
+Nona ♡
+
+                </div>
+
+
+            </div>
+
+
+            <button
+                class="primary-btn continue-btn"
+                onclick="openPageFour()"
+            >
+
+                terakhir ♡
+
+            </button>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             PAGE 4
+        ================================================= -->
+
+        <section
+            class="page page-four"
+            id="page4"
+        >
+
+
+            <div class="character">
+
+                <img
+                    src="bucket.png"
+                    alt="Karakter"
+                >
+
+            </div>
+
+
+            <div class="thank-you">
+
+                MAKASIII YA, KARENA AKU PUNYA ALASAN UNTUK SELALU NUNGGUIN KAMU ♡
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+
+<script>
+
+/* =====================================================
+   MUSIC
+===================================================== */
+
+const bgMusic =
+    document.getElementById("bgMusic");
+
+const musicButton =
+    document.getElementById("musicButton");
+
+let musicStarted = false;
+
+
+/* =====================================================
+   START MUSIC
+===================================================== */
+
+function startMusic() {
+
+    if (!bgMusic) return;
+
+    bgMusic.volume = 0.45;
+
+    const playPromise =
+        bgMusic.play();
+
+    if (playPromise !== undefined) {
+
+        playPromise
+            .then(() => {
+
+                musicStarted = true;
+
+                musicButton.innerHTML = "♫";
+
+            })
+            .catch(() => {
+
+                musicStarted = false;
+
+                musicButton.innerHTML = "♪";
+
+            });
+
+    }
+
+}
+
+
+/* =====================================================
+   TRY AUTOPLAY
+===================================================== */
+
+window.addEventListener(
+    "load",
+    () => {
+
+        startMusic();
+
+    }
+);
+
+
+/* =====================================================
+   MUSIC AFTER FIRST USER INTERACTION
+===================================================== */
+
+document.addEventListener(
+    "click",
+    () => {
+
+        if (!musicStarted) {
+
+            startMusic();
+
+        }
+
+    },
+    {
+        once: true
+    }
+);
+
+
+/* =====================================================
+   MUSIC BUTTON
+===================================================== */
+
+function toggleMusic() {
+
+    if (
+        bgMusic.paused
+    ) {
+
+        bgMusic.play()
+            .then(() => {
+
+                musicStarted = true;
+
+                musicButton.innerHTML = "♫";
+
+            })
+            .catch(() => {});
+
+    } else {
+
+        bgMusic.pause();
+
+        musicStarted = false;
+
+        musicButton.innerHTML = "♪";
+
+    }
+
+}
+
+
+/* =====================================================
+   PAGE SYSTEM
+===================================================== */
+
+function showPage(pageNumber) {
+
+    document
+        .querySelectorAll(".page")
+        .forEach(page => {
+
+            page.classList.remove(
+                "active"
+            );
+
+        });
+
+
+    const targetPage =
+        document.getElementById(
+            "page" + pageNumber
+        );
+
+
+    targetPage.classList.add(
+        "active"
+    );
+
+}
+
+
+/* =====================================================
+   PAGE 1 → PAGE 2
+===================================================== */
+
+function openPageTwo() {
+
+    startMusic();
+
+    createHearts();
+
+    setTimeout(() => {
+
+        showPage(2);
+
+    }, 180);
+
+}
+
+
+/* =====================================================
+   YES BUTTON
+===================================================== */
+
+function yesAnswer() {
+
+    startMusic();
+
+    createHearts();
+
+    setTimeout(() => {
+
+        showPage(3);
+
+    }, 350);
+
+}
+
+
+/* =====================================================
+   NO BUTTON
+===================================================== */
+
+let yesScale = 1;
+
+
+function noAnswer() {
+
+    startMusic();
+
+    yesScale += 0.35;
+
+
+    const yesButton =
+        document.getElementById(
+            "yesBtn"
+        );
+
+
+    const noButton =
+        document.getElementById(
+            "noBtn"
+        );
+
+
+    yesButton.style.transform =
+        `scale(${yesScale})`;
+
+
+    noButton.style.transform =
+        `scale(${Math.max(
+            0.65,
+            1 -
+            ((yesScale - 1) * 0.15)
+        )})`;
+
+
+    createHearts();
+
+
+    if (
+        yesScale >= 2.5
+    ) {
+
+        yesButton.style.zIndex =
+            "10";
+
+        yesButton.style.position =
+            "relative";
+
+    }
+
+}
+
+
+/* =====================================================
+   PAGE 3 → PAGE 4
+===================================================== */
+
+function openPageFour() {
+
+    startMusic();
+
+    createHearts();
+
+    setTimeout(() => {
+
+        showPage(4);
+
+        createHearts();
+
+    }, 300);
+
+}
+
+
+/* =====================================================
+   FLOATING HEART
+===================================================== */
+
+function createHeart() {
+
+    const heart =
+        document.createElement(
+            "div"
+        );
+
+
+    heart.className =
+        "floating-heart";
+
+
+    heart.innerHTML =
+        Math.random() > .5
+            ? "♡"
+            : "♥";
+
+
+    heart.style.left =
+        (
+            Math.random() * 100
+        ) + "vw";
+
+
+    heart.style.fontSize =
+        (
+            12 +
+            Math.random() * 12
+        ) + "px";
+
+
+    heart.style.animationDuration =
+        (
+            4 +
+            Math.random() * 2
+        ) + "s";
+
+
+    document.body.appendChild(
+        heart
+    );
+
+
+    setTimeout(() => {
+
+        heart.remove();
+
+    }, 6500);
+
+}
+
+
+/* =====================================================
+   HEART BURST
+===================================================== */
+
+function createHearts() {
+
+    for (
+        let i = 0;
+        i < 6;
+        i++
+    ) {
+
+        setTimeout(
+            createHeart,
+            i * 120
+        );
+
+    }
+
+}
+
+
+/* =====================================================
+   RANDOM HEART
+===================================================== */
+
+setInterval(() => {
+
+    if (
+        Math.random() > .6
+    ) {
+
+        createHeart();
+
+    }
+
+}, 3000);
+
+</script>
+
+
+</body>
+
+</html>
